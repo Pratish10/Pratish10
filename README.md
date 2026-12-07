@@ -71,7 +71,7 @@ Leadership:             Hiring & technical interviewing, Mentorship, code review
 ## Certifications
 
 - 🟦 **Microsoft Certified: Azure Fundamentals (AZ-900)** — May 2026
-- 🟦 **Microsoft Azure AI Developer Associate (AI-200)** — In progress · 2026
+- 🟦 **Microsoft Azure AI Developer Associate (AI-103)** — In progress · 2026
 
 ---
 
